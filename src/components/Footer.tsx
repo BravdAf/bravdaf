@@ -9,7 +9,7 @@ const Footer = () => {
             </span>
             <div>
               <div className="font-display font-bold text-background">Les Braves d'Affaires</div>
-              <div className="text-xs">Connecter l'Afrique au monde.</div>
+              <div className="text-xs">Des idées audacieuses aux solutions concrètes.</div>
             </div>
           </div>
           <div className="flex items-center gap-6 text-sm">
