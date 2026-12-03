@@ -18,7 +18,7 @@ const Contact = () => {
               </p>
               <div className="mt-8 flex flex-col sm:flex-row gap-4">
                 <Button asChild size="lg" className="gradient-gold border-0 text-accent-foreground h-12 px-7 hover:opacity-95">
-                  <a href="mailto:bravdaf@entreprise.com">
+                  <a href="mailto:infos@bravdaf.com">
                     Nous contacter
                     <ArrowRight className="ml-1 w-4 h-4" />
                   </a>
@@ -31,9 +31,12 @@ const Contact = () => {
                 <Mail className="w-5 h-5 text-accent shrink-0 mt-1" />
                 <div>
                   <div className="text-sm text-primary-foreground/70">Email</div>
-                  <a href="mailto:bravdaf@entreprise.com" className="text-primary-foreground font-semibold hover:text-accent transition-smooth">
-                    bravdaf@entreprise.com
+                  <a href="mailto:infos@bravdaf.com" className="text-primary-foreground font-semibold hover:text-accent transition-smooth">
+                    infos@bravdaf.com
                   </a>
+                  <a href="mailto:direction@bravdaf.com" className="text-primary-foreground font-semibold hover:text-accent transition-smooth block mt-1">
+  direction@bravdaf.com
+</a>
                 </div>
               </div>
               <div className="flex items-start gap-4 p-5 rounded-2xl bg-primary-foreground/10 backdrop-blur-sm border border-primary-foreground/15">
