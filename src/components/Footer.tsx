@@ -8,7 +8,7 @@ const Footer = () => {
               B
             </span>
             <div>
-              <div className="font-display font-bold text-background">Les Braves d'Afrique</div>
+              <div className="font-display font-bold text-background">Les Braves d'Affaires</div>
               <div className="text-xs">Connecter l'Afrique au monde.</div>
             </div>
           </div>
