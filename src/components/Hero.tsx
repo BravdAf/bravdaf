@@ -19,7 +19,7 @@ const Hero = () => {
         <div className="max-w-3xl animate-fade-up">
           {/* <span className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-accent/15 border border-accent/30 text-accent text-sm font-medium backdrop-blur-sm">
             <Sparkles className="w-3.5 h-3.5" />
-            Made by Africans · Built for the World
+            Made by Braves · Built for solutions
           </span> */}
 
           <h1 className="mt-6 text-5xl md:text-7xl font-display font-bold text-primary-foreground text-balance leading-[1.05]">
@@ -53,7 +53,7 @@ const Hero = () => {
             {[
               { k: "1", v: "Plateforme en ligne" },
               { k: "3+", v: "Produits en développement" },
-              { k: "🌍", v: "Vision panafricaine" },
+              { k: "🌍", v: "Vision des Affaires" },
             ].map((s) => (
               <div key={s.v}>
                 <div className="font-display text-3xl md:text-4xl font-bold text-accent">{s.k}</div>
