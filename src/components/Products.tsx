@@ -1,4 +1,4 @@
-import { ArrowUpRight, Wheat, ShoppingBag, Smartphone, Lock } from "lucide-react";
+import { ArrowUpRight, Wheat, ShoppingBag, Smartphone, Lock, QrCode } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import epiafrika from "@/assets/epiafrika.png";
 
@@ -25,6 +25,16 @@ const products: Product[] = [
     accent: "from-amber-500 to-orange-600",
     logo: epiafrika,
   },
+  {
+  name: "BravScan",
+  tagline: "QR code pour retrouver",
+  description:
+    "Un QR code pour retrouver une personne vulnérable ou recherchée, un animal ou un objet perdu. Essai gratuit 3 mois, puis 4,99 $/mois ou 49,99 $/an.",
+  status: "live",
+  url: "https://bravscan.bravdaf.com",
+  icon: QrCode,
+  accent: "from-blue-900 to-teal-500",
+},
   {
     name: "BravShop",
     tagline: "Boutiques en ligne clé-en-main",
@@ -57,7 +67,7 @@ const Products = () => {
             Un écosystème en pleine <span className="text-primary">expansion</span>
           </h2>
           <p className="mt-5 text-lg text-muted-foreground">
-            Découvrez nos plateformes — une déjà en ligne, d'autres en développement actif.
+            Découvrez nos plateformes — deux déjà en ligne, d'autres en développement actif.
           </p>
         </div>
 
