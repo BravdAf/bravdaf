@@ -15,7 +15,7 @@ const pillars = [
   {
     icon: Sparkles,
     title: "Valeurs",
-    text:"Innovation, qualité et impact social. Nous transformons les talents et les idées en opportunités de croissance et de développement durable.",`
+    text:"Innovation, qualité et impact social. Nous transformons les talents et les idées en opportunités de croissance et de développement durable.",
 },
 ];
 
