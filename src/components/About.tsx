@@ -10,14 +10,14 @@ const pillars = [
   {
     icon: Globe2,
     title: "Vision",
-    text: "Devenir un groupe international multisectoriel qui transforme les idées en entreprises, les innovations en solutions et les opportunités en richesses durables, en contribuant au développement économique des marchés et à son rayonnement à l'échelle mondiale. »",
+    text: "Devenir un groupe international multisectoriel qui transforme les idées en entreprises, les innovations en solutions et les opportunités en richesses durables, en contribuant au développement économique des marchés et à son rayonnement à l'échelle mondiale.",
   },
   {
     icon: Sparkles,
     title: "Valeurs",
-    text: "Innovation, qualité et impact social. 
+    text: "Innovation, qualité et impact social" 
 Nous transformons les talents et les idées en opportunités de croissance et de développement durable.",
-  },
+},
 ];
 
 const About = () => {
