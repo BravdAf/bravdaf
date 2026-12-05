@@ -14,7 +14,7 @@ const Contact = () => {
               </h2>
               <p className="mt-5 text-lg text-primary-foreground/85 max-w-lg">
                 Partenariats, investissements ou collaborations — parlons de votre projet
-                et construisons ensemble un pont entre l'Afrique et le monde.
+                et construisons ensemble un avenir d'affaires.
               </p>
               <div className="mt-8 flex flex-col sm:flex-row gap-4">
                 <Button asChild size="lg" className="gradient-gold border-0 text-accent-foreground h-12 px-7 hover:opacity-95">
