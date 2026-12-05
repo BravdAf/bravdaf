@@ -10,12 +10,13 @@ const pillars = [
   {
     icon: Globe2,
     title: "Vision",
-    text: "Bâtir un pont entre l'Afrique et le reste du monde, en facilitant l'accès aux opportunités, aux produits et aux services issus du continent.",
+    text: "Devenir un groupe international multisectoriel qui transforme les idées en entreprises, les innovations en solutions et les opportunités en richesses durables, en contribuant au développement économique des marchés et à son rayonnement à l'échelle mondiale. »",
   },
   {
     icon: Sparkles,
     title: "Valeurs",
-    text: "Innovation, qualité et impact social. Nous valorisons les talents africains et créons des opportunités économiques durables.",
+    text: "Innovation, qualité et impact social. 
+Nous transformons les talents et les idées en opportunités de croissance et de développement durable.",
   },
 ];
 
@@ -27,12 +28,12 @@ const About = () => {
           <div>
             <span className="text-sm font-semibold tracking-widest uppercase text-primary">À propos</span>
             <h2 className="mt-3 text-4xl md:text-5xl font-display font-bold text-balance leading-tight">
-              La technologie au service du <span className="text-primary">Made in Africa</span>
+              La technologie au service du <span className="text-primary">développement et de l'innovation</span>
             </h2>
             <p className="mt-6 text-lg text-muted-foreground leading-relaxed">
               BravdAf est une entreprise innovante spécialisée dans le numérique, la promotion
               commerciale et les services multisectoriels. Basée à Gatineau (Canada), elle déploie
-              son écosystème vers l'Afrique et la diaspora.
+              progressivement son écosystème à des marchés en forte croissance. 
             </p>
 
             <div className="mt-10 space-y-6">
