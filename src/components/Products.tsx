@@ -1,4 +1,4 @@
-import { ArrowUpRight, Wheat, ShoppingBag, Smartphone, Lock, QrCode } from "lucide-react";
+import { ArrowUpRight, Wheat, ShoppingBag, Partypopper, Lock, QrCode } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import epiafrika from "@/assets/epiafrika.png";
 
@@ -45,14 +45,15 @@ const products: Product[] = [
     accent: "from-rose-500 to-red-600",
   },
   {
-    name: "BravConnect",
-    tagline: "App mobile communautaire",
-    description:
-      "Une application qui relie la diaspora africaine aux services, événements et opportunités du continent.",
-    status: "soon",
-    icon: Smartphone,
-    accent: "from-emerald-500 to-teal-600",
-  },
+  name: "NjokaVibes",
+  tagline: "Événements de la diaspora",
+  description:
+    "La plateforme qui alerte la diaspora des concerts, fêtes, afterworks et événements africains près de chez elle. Gratuit 3 mois, puis 5 $/mois.",
+  status: "live",
+  url: "https://muse.ai/s/njokavibes-xmxi76xyjxrgxsrg/wAGOdES0XlMUSxCaQ-U4AoMVwhtMAXYQHU7wLUfaaRo",
+  icon: PartyPopper,
+  accent: "from-fuchsia-500 to-amber-500",
+},
 ];
 
 const Products = () => {
@@ -67,7 +68,7 @@ const Products = () => {
             Un écosystème en pleine <span className="text-primary">expansion</span>
           </h2>
           <p className="mt-5 text-lg text-muted-foreground">
-            Découvrez nos plateformes — deux déjà en ligne, d'autres en développement actif.
+            Découvrez nos plateformes — trois déjà en ligne, d'autres en développement actif.
           </p>
         </div>
 
