@@ -50,7 +50,7 @@ const products: Product[] = [
   description:
     "La plateforme qui alerte la diaspora des concerts, fêtes, afterworks et événements africains près de chez elle. Gratuit 3 mois, puis 5 $/mois.",
   status: "live",
-  url: "https://muse.ai/s/njokavibes-xmxi76xyjxrgxsrg/wAGOdES0XlMUSxCaQ-U4AoMVwhtMAXYQHU7wLUfaaRo",
+  url: url: "https://njokavibes.bravdaf.com",
   icon: PartyPopper,
   accent: "from-fuchsia-500 to-amber-500",
 },
