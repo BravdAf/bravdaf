@@ -1,4 +1,4 @@
-import { ArrowUpRight, Wheat, ShoppingBag, Partypopper, Lock, QrCode } from "lucide-react";
+import { ArrowUpRight, Wheat, ShoppingBag, PartyPopper, Lock, QrCode } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import epiafrika from "@/assets/epiafrika.png";
 
