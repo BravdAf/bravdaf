@@ -51,7 +51,7 @@ const Hero = () => {
 
           <div className="mt-14 grid grid-cols-3 gap-6 max-w-xl">
             {[
-              { k: "1", v: "Plateforme en ligne" },
+              { k: "3", v: "Plateforme en ligne" },
               { k: "3+", v: "Produits en développement" },
               { k: "🌍", v: "Vision des Affaires" },
             ].map((s) => (
